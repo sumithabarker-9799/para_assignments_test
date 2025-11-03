@@ -1,0 +1,11 @@
+id,season,city,date,team1,team2,toss_winner,toss_decision,result,winner
+1,2008,Bangalore,18-04-2008,Kolkata Knight Riders,RCB,Kolkata Knight Riders,bat,normal,Kolkata Knight Riders
+2,2008,Chandigarh,19-04-2008,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,Chennai Super Kings
+3,2009,Delhi,02-05-2009,Mumbai Indians,RCB,Mumbai Indians,bat,normal,RCB
+4,2010,Mumbai,13-03-2010,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,normal,Chennai Super Kings
+5,2010,Kolkata,14-03-2010,RCB,Kolkata Knight Riders,RCB,bat,normal,RCB
+6,2011,Chennai,10-04-2011,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,normal,Chennai Super Kings
+7,2012,Pune,01-05-2012,Pune Warriors,Delhi Capitals,Delhi Capitals,field,normal,Delhi Capitals
+8,2013,Hyderabad,05-05-2013,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,normal,Rajasthan Royals
+9,2014,Jaipur,14-05-2014,Rajasthan Royals,RCB,RCB,field,normal,Rajasthan Royals
+10,2015,Delhi,20-05-2015,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,normal,Chennai Super Kings

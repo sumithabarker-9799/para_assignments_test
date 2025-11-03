@@ -1,0 +1,11 @@
+match_id,inning,batting_team,bowling_team,over,ball,batsman,non_striker,bowler,is_super_over,wide_runs,bye_runs,legbye_runs,noball_runs,penalty_runs,batsman_runs,extra_runs,total_runs,player_dismissed,dismissal_kind,fielder
+1,1,Kolkata Knight Riders,RCB,1,1,S Ganguly,BB McCullum,Zaheer Khan,0,0,0,0,0,0,0,0,0,,,
+1,1,Kolkata Knight Riders,RCB,1,2,BB McCullum,S Ganguly,Zaheer Khan,0,0,0,0,0,0,4,0,4,,,
+1,1,Kolkata Knight Riders,RCB,2,3,BB McCullum,S Ganguly,Praveen Kumar,0,0,0,0,0,0,6,0,6,,,
+2,1,Chennai Super Kings,Punjab Kings,1,1,M Vijay,MS Dhoni,I Pathan,0,0,0,0,0,0,1,0,1,,,
+2,1,Chennai Super Kings,Punjab Kings,1,2,MS Dhoni,M Vijay,I Pathan,0,0,0,0,0,0,0,1,1,,,
+3,1,Mumbai Indians,RCB,1,1,S Tendulkar,SR Watson,Zaheer Khan,0,0,0,0,0,0,2,0,2,,,
+3,1,Mumbai Indians,RCB,1,2,SR Watson,S Tendulkar,Zaheer Khan,0,0,0,0,0,0,0,0,0,,,
+4,2,Chennai Super Kings,Delhi Capitals,1,1,MS Dhoni,SK Raina,M Sharma,0,0,0,0,0,0,6,0,6,,,
+4,2,Chennai Super Kings,Delhi Capitals,1,2,SK Raina,MS Dhoni,M Sharma,0,0,0,0,0,0,1,0,1,,,
+5,1,RCB,Kolkata Knight Riders,1,1,V Kohli,AB de Villiers,S Narine,0,0,0,0,0,0,0,0,0,V Kohli,bowled,

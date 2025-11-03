@@ -1,0 +1,22 @@
+Create a Virtual Environment
+Open a terminal or command prompt in your project folder.
+Run the following command:
+
+python -m venv penv
+
+Activate the Virtual Environment
+Windows:
+
+penv\Scripts\activate
+
+pip install -r requirements.txt
+
+Create Required Folders
+In the project root folder, create two directories:
+
+producer/ upload high size image 
+
+and run main_file.py 
+
+consumer/u will find the compressed image
+
